@@ -1,0 +1,21 @@
+# Enable rewrite engine
+RewriteEngine On
+
+# Set base directory (adjust if project is in a subdirectory)
+# If project is at http://localhost/C_M/, uncomment and set:
+RewriteBase /C_M/
+
+# Redirect to index.php if file doesn't exist (optional - for clean URLs)
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_FILENAME} !-d
+# RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Prevent directory listing
+Options -Indexes
+
+# Set default charset
+AddDefaultCharset UTF-8
+
+# Enable PHP error display (disable in production)
+# php_flag display_errors On
+
